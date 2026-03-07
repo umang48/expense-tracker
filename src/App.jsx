@@ -6,6 +6,7 @@ import IncomeExpense from './components/IncomeExpense';
 import TransactionForm from './components/TransactionForm';
 import TransactionList from './components/TransactionList';
 import Reports from './components/Reports';
+import Footer from './components/Footer';
 
 function App() {
   const [activeTab, setActiveTab] = useState('dashboard');
@@ -50,6 +51,8 @@ function App() {
           ) : (
             <Reports />
           )}
+          
+          <Footer />
         </div>
       </div>
     </TransactionProvider>

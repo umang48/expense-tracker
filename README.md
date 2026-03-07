@@ -45,3 +45,17 @@ npm run dev
 - React Context API for state management
 - Local storage for data persistence
 - Modern React hooks (useState, useEffect, useContext)
+
+## Developer
+
+**Umang Prajapati**
+- Portfolio: [phptutorialpoints.in](https://phptutorialpoints.in/)
+- GitHub: [github.com/umang48/expense-tracker](https://github.com/umang48/expense-tracker)
+- Live Demo: [expense-tracker.phptutorialpoints.in](https://expense-tracker.phptutorialpoints.in/)
+
+## Developer
+
+**Umang Prajapati**
+- Portfolio: [phptutorialpoints.in](https://phptutorialpoints.in/)
+- GitHub: [github.com/umang48/expense-tracker](https://github.com/umang48/expense-tracker)
+- Live Demo: [expense-tracker.phptutorialpoints.in](https://expense-tracker.phptutorialpoints.in/)
